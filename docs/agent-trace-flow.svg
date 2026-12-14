@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 548" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Trace Lab: from a trace to a decision</title>
+  <desc id="desc">Read events in file order, track state per run and action, and report findings with line numbers. Flag attempts without approval or after success. Failed writes may be retried after approval.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1l7 4-7 4" fill="none" stroke="#354550" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#dcd1bd"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="916" height="544" rx="24" fill="#f8f2e7" stroke="#d8cbb4" stroke-width="2"/>
+  <rect x="13" y="13" width="894" height="522" rx="16" fill="url(#grid)" opacity=".55"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" fill="#222d33">
+    <text x="46" y="56" font-size="14" font-weight="700" letter-spacing="2.2" fill="#516878">AGENT TRACE LAB · SYSTEM FLOW</text>
+    <text x="46" y="97" font-size="33" font-weight="750">Did the agent write at the right time?</text>
+    <text x="47" y="125" font-size="16" fill="#43545a">A deterministic audit of approval and retry behavior.</text>
+
+    <g stroke="#596b6e" stroke-width="1.8">
+      <rect x="46" y="167" width="226" height="121" rx="14" fill="#fffdf7"/>
+      <rect x="347" y="167" width="226" height="121" rx="14" fill="#eef3ef"/>
+      <rect x="648" y="167" width="226" height="121" rx="14" fill="#fffdf7"/>
+    </g>
+    <g font-size="12" font-weight="700" letter-spacing="1.5" fill="#516878">
+      <text x="65" y="194">01 · INPUT</text><text x="366" y="194">02 · DECISION</text><text x="667" y="194">03 · OUTPUT</text>
+    </g>
+    <g font-size="23" font-weight="700">
+      <text x="64" y="229">Read the trace</text><text x="365" y="229">Track each action</text><text x="666" y="229">Report findings</text>
+    </g>
+    <g font-size="15" fill="#405158">
+      <text x="65" y="255">One event per line.</text><text x="65" y="275">Keep the recorded order.</text>
+      <text x="366" y="255">Key: run ID + action ID.</text><text x="366" y="275">Check approval and success.</text>
+      <text x="667" y="255">Point to the exact line.</text><text x="667" y="275">Terminal output or JSON.</text>
+    </g>
+    <g fill="none" stroke="#354550" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M276 225q31 -5 64 0"/><path d="M578 225q33 -5 63 0"/>
+      <path d="M460 290v32"/><path d="M460 323H253q-8 0 -8 11v16"/><path d="M460 323h207q8 0 8 11v16"/>
+    </g>
+    <rect x="46" y="357" width="401" height="122" rx="14" fill="#edf4ef" stroke="#688272" stroke-width="1.6"/>
+    <rect x="473" y="357" width="401" height="122" rx="14" fill="#fcf0e7" stroke="#a26b56" stroke-width="1.6"/>
+    <g font-size="13" font-weight="700" letter-spacing="1.4">
+      <text x="66" y="385" fill="#365e4b">CLEAN TRACE</text><text x="493" y="385" fill="#864331">FLAGGED TRACE</text>
+    </g>
+    <g font-size="19" font-weight="720">
+      <text x="65" y="418">Approved, failed, retried</text><text x="492" y="418">Too early or once too many</text>
+    </g>
+    <g font-size="15" fill="#405158">
+      <text x="65" y="444">The retry is the first success.</text>
+      <text x="492" y="444">Flag a write before approval or after success.</text>
+    </g>
+    <path d="M65 423q111 4 244 0" fill="none" stroke="#63836b" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M492 423q120 3 268 -1" fill="none" stroke="#b4664c" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="47" y="514" font-size="14" fill="#4f6065">Reads evidence only. It does not approve or execute writes.</text>
+  </g>
+</svg>
