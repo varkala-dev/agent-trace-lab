@@ -1,0 +1,4 @@
+{"run_id":"demo-1","action_id":"reserve-001","event":"approval_requested","at":"2026-12-14T08:00:00Z"}
+{"run_id":"demo-1","action_id":"reserve-001","event":"approved","at":"2026-12-14T08:00:01Z"}
+{"run_id":"demo-1","action_id":"reserve-001","event":"write_failed","at":"2026-12-14T08:00:02Z"}
+{"run_id":"demo-1","action_id":"reserve-001","event":"write_succeeded","at":"2026-12-14T08:00:03Z"}
